@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Continental Network">
+  <title>Continental Network</title>
+  <!-- inner links: every data center talks to the others -->
+  <g stroke="#FFB547" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+    <path d="M36.7 11.3 6 24l30.7 12.7"/>
+  </g>
+  <!-- the C: five data centers on one backbone -->
+  <path d="M36.7 11.3A18 18 0 1 0 36.7 36.7" fill="none" stroke="#FFB547" stroke-width="3.4" stroke-linecap="round"/>
+  <g fill="#FFB547">
+    <circle cx="36.7" cy="11.3" r="4"/>
+    <circle cx="11.3" cy="11.3" r="4"/>
+    <circle cx="6" cy="24" r="4"/>
+    <circle cx="11.3" cy="36.7" r="4"/>
+  </g>
+  <circle cx="36.7" cy="36.7" r="4" fill="#7FD6B4"/>
+</svg>
